@@ -66,7 +66,7 @@
 
 Eat App is a restaurant reservation and table management platform used by restaurants and restaurant groups to take bookings, manage floor plans and tables, build guest CRM profiles, and run front-of-house operations. Its developer surface is a partner/key-gated REST platform - a Partner API for booking channels to read availability and post reservations, and a Concierge API for restaurants, vendors, and groups to sync reservations, guests, availability, restaurants, and groups. Both use JSON:API-style responses, Bearer-token authentication, and an api.eat-sandbox.co sandbox mirroring api.eatapp.co production. Eat App also exposes a Restaurant MCP server for connecting AI assistants. API access is granted on request rather than fully self-serve.
 
-**Areas:** Restaurant · Reservations · Table Management · Hospitality · Booking · Guest CRM · Availability
+**Areas:** Restaurant · Reservations · Table Management · Hospitality · Booking · Guest CRM · Availability · Reservation · Software-as-a-Service
 
 ## Eat App on APIs.io
 
@@ -92,6 +92,26 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Eat App Agentic Access](https://apis.io/agentic-access/eat-app/eat-app-agentic-access/)
 
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [AvailabilityRangeInput](https://apis.io/schemas/eat-app/eat-app-availability-range-input/)
+- [AvailabilityResponse](https://apis.io/schemas/eat-app/eat-app-availability-response/)
+- [ConciergeReservationInput](https://apis.io/schemas/eat-app/eat-app-concierge-reservation-input/)
+- [GenericResponse](https://apis.io/schemas/eat-app/eat-app-generic-response/)
+- [GuestListResponse](https://apis.io/schemas/eat-app/eat-app-guest-list-response/)
+- [GuestResponse](https://apis.io/schemas/eat-app/eat-app-guest-response/)
+- [PartnerReservationInput](https://apis.io/schemas/eat-app/eat-app-partner-reservation-input/)
+- [ReservationListResponse](https://apis.io/schemas/eat-app/eat-app-reservation-list-response/)
+- [ReservationResponse](https://apis.io/schemas/eat-app/eat-app-reservation-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Eat App Context](https://apis.io/jsonld/eat-app/eat-app-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -103,6 +123,12 @@ Postman and Open Collection request collections.
 - [Eat App Platform Concierge - Availability Partner - Availability API](https://apis.io/collections/eat-app/open-eat-app-partner-availability-api/)
 - [Eat App Platform Concierge - Availability Partner - Reservations API](https://apis.io/collections/eat-app/open-eat-app-partner-reservations-api/)
 - [Eat App Platform Concierge - Availability Tables and Floor Plans (Modeled) API](https://apis.io/collections/eat-app/open-eat-app-tables-and-floor-plans-modeled-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Eat App API Rules](https://apis.io/rules/eat-app/eat-app-rules/)
 
 #### Security (2)
 
@@ -135,24 +161,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://eatapp.co)
 - [Documentation](https://restaurant.eatapp.co/knowledge/documentation)
+- [Getting started](https://restaurant.eatapp.co/knowledge/getting-started)
+- [Pricing](https://restaurant.eatapp.co/pricing)
 - [Sign up](https://eatapp.co/integrations)
 - [Blog](https://restaurant.eatapp.co/blog)
-- [GitHub](https://github.com/eatapp)
+- [Trust centre](https://trust.eatapp.co/)
+- [Terms of service](https://restaurant.eatapp.co/terms)
+- [Privacy policy](https://restaurant.eatapp.co/privacy?utm_source=Homepage&utm_medium=footer&utm_campaign=eatapp.co&utm_content=Privacy)
 
 ## API Evangelist rating
 
-**Kin Score 30.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 50.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 55.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 26.1** — agent-aware
+**Agent readiness 32.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -162,7 +192,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -175,8 +205,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/eat-app/](https://apis.io/providers/eat-app/).
 
